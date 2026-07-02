@@ -1,0 +1,53 @@
+import type { editor } from "monaco-editor";
+
+// "Solen Night" — a void/electric-blue editor theme. Syntax colors lean cool
+// (blues, lavenders, cyans) to stay inside the SolenVisuals world while keeping
+// code readable.
+export const SOLEN_NIGHT: editor.IStandaloneThemeData = {
+  base: "vs-dark",
+  inherit: true,
+  rules: [
+    { token: "", foreground: "E8E9FF", background: "07071C" },
+    { token: "comment", foreground: "5A5F99", fontStyle: "italic" },
+    { token: "keyword", foreground: "6D7BFF", fontStyle: "bold" },
+    { token: "operator", foreground: "8A93FF" },
+    { token: "string", foreground: "7FE3FF" },
+    { token: "number", foreground: "B59CFF" },
+    { token: "type", foreground: "9AB8FF" },
+    { token: "identifier", foreground: "E8E9FF" },
+    { token: "delimiter", foreground: "9AA0D0" },
+    { token: "tag", foreground: "6D7BFF" },
+    { token: "attribute.name", foreground: "9AB8FF" },
+    { token: "attribute.value", foreground: "7FE3FF" },
+    { token: "function", foreground: "8AB4FF" },
+    { token: "variable", foreground: "C7CBFF" },
+  ],
+  colors: {
+    "editor.background": "#07071C",
+    "editor.foreground": "#E8E9FF",
+    "editorLineNumber.foreground": "#3A3F73",
+    "editorLineNumber.activeForeground": "#6D7BFF",
+    "editor.selectionBackground": "#3333CC55",
+    "editor.inactiveSelectionBackground": "#3333CC33",
+    "editor.lineHighlightBackground": "#10103A66",
+    "editorCursor.foreground": "#6D7BFF",
+    "editorWhitespace.foreground": "#1C1C44",
+    "editorIndentGuide.background1": "#16163C",
+    "editorIndentGuide.activeBackground1": "#3333CC",
+    "editor.findMatchBackground": "#4444FF66",
+    "editor.findMatchHighlightBackground": "#4444FF33",
+    "editorBracketMatch.background": "#3333CC44",
+    "editorBracketMatch.border": "#6D7BFF",
+    "scrollbarSlider.background": "#3333CC44",
+    "scrollbarSlider.hoverBackground": "#3333CC77",
+    "scrollbarSlider.activeBackground": "#4444FF99",
+    "editorWidget.background": "#0A0A2E",
+    "editorWidget.border": "#22224F",
+    "editorSuggestWidget.background": "#0A0A2E",
+    "editorSuggestWidget.border": "#22224F",
+    "editorSuggestWidget.selectedBackground": "#3333CC55",
+    "editorHoverWidget.background": "#0A0A2E",
+    "editorHoverWidget.border": "#22224F",
+    "editorGutter.background": "#07071C",
+  },
+};

@@ -1,0 +1,31 @@
+{
+  "name": "solenpen",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SolenPen — a live code playground. Write HTML/CSS/JS, see it run instantly, with npm imports, preprocessors, save/export and a built-in AI assistant.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.6.0",
+    "lucide-react": "^0.408.0",
+    "marked": "^12.0.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-resizable-panels": "^2.1.1",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@babel/standalone": "^7.25.6",
+    "@types/babel__standalone": "^7.1.7",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "jszip": "^3.10.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.3"
+  }
+}
